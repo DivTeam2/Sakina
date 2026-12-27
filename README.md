@@ -1,2 +1,11 @@
-# Sakina
-Sakina: Arabic and English home screen for Android TV with prayer times, adhan and Quran
+# Sakina · سكينة
+
+An Arabic and English home screen for Android TV: prayer times, adhan, Quran, tasbeeh, and photos of the Emirates.
+
+شاشة رئيسية لأجهزة أندرويد تي في: مواقيت الصلاة والأذان والقرآن الكريم والتسبيح وصور من الإمارات.
+
+**Install:** download `SakinaHome.apk` from https://github.com/DivTeam2/Sakina/releases/latest and open it on the TV (Android 5 or newer).
+
+**Update:** on the TV, open Screen settings › About › Update Sakina. From version 1.12.0 on, Sakina looks for a new version once a day, and Android asks before it installs.
+
+**للتحديث:** من التلفزيون افتح إعدادات الشاشة › حول › تحديث سكينة.
