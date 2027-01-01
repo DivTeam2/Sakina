@@ -6,6 +6,6 @@ An Arabic and English home screen for Android TV: prayer times, athan, Quran, ta
 
 **Install:** download `SakinaHome.apk` from the [latest release](https://github.com/DivTeam2/Sakina/releases/latest) and open it on the TV (Android 5 or newer).
 
-**Update:** on the TV, open Screen settings › About › Update Sakina. From version 1.12.0 on, Sakina looks for a new version once a day and Android asks before it installs.
+**Update:** on the TV, open Screen settings › About › Update Sakina. To get new versions by themselves, turn on Automatic update there: at every start, every day or every week. Android asks before it installs.
 
-**للتحديث:** من التلفزيون افتح إعدادات الشاشة › حول › تحديث سكينة.
+**للتحديث:** من التلفزيون افتح إعدادات الشاشة › حول › تحديث سكينة، أو شغّل «التحديث التلقائي» هناك.
